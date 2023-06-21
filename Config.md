@@ -21,3 +21,22 @@ Can be one of 4 options:
 2. 'track' - User is promoted along an LP track
 3. 'manualpromote' - User is stripped of one rank and given another
 4. 'rank' - User is given a rank (Added to an LP group)
+
+## Compulsory_Tutorial_Promotion_RankOld
+**Used if 'track' or 'manualpromote' are selected**
+Specifies the rank to remove from the player in a manual promote or a track promotion.
+In a track promotion it is less applicable, and if in doubt can be set to the rank below that of the new rank
+
+## Compulsory_Tutorial_Promotion_RankNew
+**Used if 'track' or 'manualpromote' are selected**
+Specifies the rank to give to a player in a manual promote or a track promotion.
+In a track promotion, the tutorials plugin will promote a player through the track up to this rank. If a player is already of this rank or higher, then it won't promote them further.
+
+## Compulsory_Tutorial_Promotion_Track
+**Used if 'track' is selected**
+Specifies the name of the track to promote a player through
+
+## Compulsory_Tutorial_Promotion_TrackOutline
+**Used if 'track' is selected**
+Outlines the order of ranks in the track.
+It is very important that this is kept up to date as it gives the plugin vital information about the nature of ranks in the track.
