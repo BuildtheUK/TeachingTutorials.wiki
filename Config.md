@@ -15,6 +15,7 @@
 
 ## Compulsory_Tutorial
 **Whether or not the player must complete a compulsory tutorial before doing other tutorials**
+
 true or false
 
 ## Compulsory_Tutorial_Promotion_Type
