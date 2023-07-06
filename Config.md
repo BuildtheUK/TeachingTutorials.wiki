@@ -13,6 +13,10 @@
 ## MySQL_password
 **The associated password of the username used to access the DB**
 
+## MySQL_password
+**Whether or not the player must complete a compulsory tutorial before doing other tutorials**
+true or false
+
 ## Compulsory_Tutorial_Promotion_Type
 **Specifies the type of promotion that occurs on completion of the compulsory tutorial**
 
