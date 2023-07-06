@@ -13,7 +13,7 @@
 ## MySQL_password
 **The associated password of the username used to access the DB**
 
-## MySQL_password
+## Compulsory_Tutorial
 **Whether or not the player must complete a compulsory tutorial before doing other tutorials**
 true or false
 
