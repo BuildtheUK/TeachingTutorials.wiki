@@ -19,6 +19,7 @@
 true or false
 
 If you have selected this as true then you must specify a promotion type (below)
+
 If you have selected this as false then the options below can be blank or anything. They will be ignored.
 
 ## Compulsory_Tutorial_Promotion_Type
