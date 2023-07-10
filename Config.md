@@ -13,6 +13,9 @@
 ## MySQL_password
 **The associated password of the username used to access the DB**
 
+## Learning_Menu_Slot
+**The slot that the learning menu should appear in**
+
 ## Compulsory_Tutorial
 **Whether or not the player must complete a compulsory tutorial before doing other tutorials**
 
