@@ -65,35 +65,45 @@ It is very important that this is kept up to date as it gives the plugin vital i
 
 ## UK_Global_DB
 **Used if selecting UKLobby above**
+
 - Specifies the DB to connect to
 
 ## UK_Global_Username
 **Used if selecting UKLobby above**
+
 - Specifies the username of the DB
 
 ## UK_Global_Password
 **Used if selecting UKLobby above**
+
 - Specifies the password of the DB
 
 ## Lobby_World
 **Used if selecting LobbyLocation above**
 
+- The world of the lobby
+
 ## Lobby_X
 **Used if selecting LobbyLocation above**
+
 x coordinate of lobby spawn
 
 ## Lobby_Y
 **Used if selecting LobbyLocation above**
+
 y coordinate of lobby spawn
 
 ## Lobby_Z
 **Used if selecting LobbyLocation above*
+
 z coordinate of lobby spawn
 
 ## Lobby_Pitch
 **Used if selecting LobbyLocation above*
+
 Yaw of lobby spawn
 
 ## Lobby_Yaw
 **Used if selecting LobbyLocation above*
+
 Pitch of lobby spawn
