@@ -56,3 +56,44 @@ Specifies the name of the track to promote a player through
 
 Outlines the order of ranks in the track.
 It is very important that this is kept up to date as it gives the plugin vital information about the nature of ranks in the track.
+
+##Lobby_TP_Type
+**Specifies what type of TP is to occur on lesson/newlocation completion**
+
+1. 'UKLobby' - Used by the BTE UK team and transfers the player to a different, lobby, server
+2. 'LobbyLocation' - Used when you want to specify a location and world on the tutorials server
+
+##UK_Global_DB
+**Used if selecting UKLobby above**
+- Specifies the DB to connect to
+
+##UK_Global_Username
+**Used if selecting UKLobby above**
+- Specifies the username of the DB
+
+##UK_Global_Password
+**Used if selecting UKLobby above**
+- Specifies the password of the DB
+
+##Lobby_World
+**Used if selecting LobbyLocation above**
+
+##Lobby_X
+**Used if selecting LobbyLocation above**
+x coordinate of lobby spawn
+
+##Lobby_Y
+**Used if selecting LobbyLocation above**
+y coordinate of lobby spawn
+
+##Lobby_Z
+**Used if selecting LobbyLocation above*
+z coordinate of lobby spawn
+
+##Lobby_Pitch
+**Used if selecting LobbyLocation above*
+Yaw of lobby spawn
+
+##Lobby_Yaw
+**Used if selecting LobbyLocation above*
+Pitch of lobby spawn
