@@ -94,16 +94,16 @@ x coordinate of lobby spawn
 y coordinate of lobby spawn
 
 ## Lobby_Z
-**Used if selecting LobbyLocation above*
+**Used if selecting LobbyLocation above**
 
 z coordinate of lobby spawn
 
 ## Lobby_Pitch
-**Used if selecting LobbyLocation above*
+**Used if selecting LobbyLocation above**
 
 Yaw of lobby spawn
 
 ## Lobby_Yaw
-**Used if selecting LobbyLocation above*
+**Used if selecting LobbyLocation above**
 
 Pitch of lobby spawn
