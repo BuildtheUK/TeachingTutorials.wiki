@@ -97,3 +97,6 @@ Yaw of lobby spawn
 **Used if selecting LobbyLocation above**
 
 Pitch of lobby spawn
+
+## Hologram_Max_Width
+**The maximum width a instruction hologram line should be before a new line is started**
