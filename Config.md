@@ -60,23 +60,13 @@ It is very important that this is kept up to date as it gives the plugin vital i
 ## Lobby_TP_Type
 **Specifies what type of TP is to occur on lesson/newlocation completion**
 
-1. 'UKLobby' - Used by the BTE UK team and transfers the player to a different, lobby, server
+1. 'Server' - Sends a /server command to the console and transfers the player to a different server
 2. 'LobbyLocation' - Used when you want to specify a location and world on the tutorials server
 
-## UK_Global_DB
-**Used if selecting UKLobby above**
+## Server_Name
+**Used if selecting Server above**
 
-- Specifies the DB to connect to
-
-## UK_Global_Username
-**Used if selecting UKLobby above**
-
-- Specifies the username of the DB
-
-## UK_Global_Password
-**Used if selecting UKLobby above**
-
-- Specifies the password of the DB
+- Specifies the server to connect to
 
 ## Lobby_World
 **Used if selecting LobbyLocation above**
