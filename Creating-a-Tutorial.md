@@ -1,4 +1,4 @@
-## Overview
+## Overview and Introduction
 All tutorials in the tutorials system are made up of a combination of 5 basic, fundamental 'Tasks'. They include:
 
 - Place - user to place a block
@@ -7,7 +7,7 @@ All tutorials in the tutorials system are made up of a combination of 5 basic, f
 - /tpll - a tpll command
 - Chat - chat message
 
- These are the building blocks of all tutorials
+These are the building blocks of all tutorials
 
 
 ## Arranging the Tasks to Form a Tutorial
