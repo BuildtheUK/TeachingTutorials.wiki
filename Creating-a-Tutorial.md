@@ -5,7 +5,7 @@ All tutorials in the tutorials system are made up of a combination of 5 basic, f
 - Select - a world edit selection
 - Command - any command
 - /tpll - a tpll command
-- chat - chat message
+- Chat - chat message
 
 
 
