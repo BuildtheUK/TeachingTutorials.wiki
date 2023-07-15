@@ -1,4 +1,4 @@
-## Overview and Introduction
+# Overview and Introduction
 All tutorials in the tutorials system are made up of a combination of 5 basic, fundamental 'Tasks'. They include:
 
 - Place - user to place a block
@@ -8,6 +8,8 @@ All tutorials in the tutorials system are made up of a combination of 5 basic, f
 - Chat - chat message
 
 These are the building blocks of all tutorials
+
+## The Fundamental Tasks
 
 ### Place
 A place task has a 'Material' and a 'Location'. A player must place the correct block in the correct location in order to complete the task.
@@ -59,5 +61,5 @@ A step is a substage of the tutorial. You divide your tutorial into steps and st
 A stage is as indicated by the name. It is just a part of the tutorial. You divide your tutorial into steps and stages to help a user get a sense for what they are trying to achieve.
 
 
-### Writing the tutorial file
+# Writing the Tutorial File
 The first line in the tutorial file must specify the tutorial name, the author and the relevance of the tutorial to each category
