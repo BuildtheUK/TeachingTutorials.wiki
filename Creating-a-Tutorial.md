@@ -37,3 +37,27 @@ A chat command has a specific case sensitive message which must be entered.
 A user must simply enter the correct message to complete the task. It may be useful for if you want them to enter how tall a building is.
 
 ## Arranging the Tasks to Form a Tutorial
+The gameplay of a tutorial is created with Stages, Steps and Groups.
+
+Stages have many steps, steps have many groups, groups have many tasks.
+
+A user will be able to see what stage and step they are on in a sidebar when playing the tutorial. Steps and stages to help a user get a sense for what they are trying to achieve. Groups provide a method for creators to allow certain things to be done in any order.
+
+### Groups
+Let's start at the bottom with Groups.
+Groups provide a method for creators to allow certain things to be done in any order. The groups themselves are made up of a list of fundamental tasks which must be completed in order.
+
+Within a step, all groups are started together. The first task in each group is always available for the player to do when the step starts. All groups stay active even if one group is started.
+The example use is when several corners need to be tplled to and a blocked placed at each corner but it doesn't matter what order you do the corners in. Each corner should be available to do from the start and the order that tasks are done in the group are 1 - the tpll and 2 - the block. Each corner will be given a group and within each group are the two tasks in the correct order.
+
+- If you just have one group in a step it will act as if the step just has a series of tasks to complete in order.
+
+### Steps
+A step is a substage of the tutorial. You divide your tutorial into steps and stages to help a user get a sense for what they are trying to achieve. A step is where instructions are displayed from, so the instructions throughout a step will be the same. All groups in a step are started the the step is started. Once all groups have had all of their tasks completed, the step will end.
+
+### Stages
+A stage is as indicated by the name. It is just a part of the tutorial. You divide your tutorial into steps and stages to help a user get a sense for what they are trying to achieve.
+
+
+### Writing the tutorial file
+The first line in the tutorial file must specify the tutorial name, the author and the relevance of the tutorial to each category
