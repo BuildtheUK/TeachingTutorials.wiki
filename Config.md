@@ -74,29 +74,19 @@ It is very important that this is kept up to date as it gives the plugin vital i
 - The world of the lobby
 
 ## Lobby_X
-**Used if selecting LobbyLocation above**
-
-x coordinate of lobby spawn
+**x coordinate of lobby spawn**
 
 ## Lobby_Y
-**Used if selecting LobbyLocation above**
-
-y coordinate of lobby spawn
+**y coordinate of lobby spawn**
 
 ## Lobby_Z
-**Used if selecting LobbyLocation above**
-
-z coordinate of lobby spawn
+**z coordinate of lobby spawn**
 
 ## Lobby_Pitch
-**Used if selecting LobbyLocation above**
-
-Yaw of lobby spawn
+** Yaw of lobby spawn**
 
 ## Lobby_Yaw
-**Used if selecting LobbyLocation above**
-
-Pitch of lobby spawn
+** Pitch of lobby spawn**
 
 ## Hologram_Max_Width
 **The maximum width a instruction hologram line should be before a new line is started**
