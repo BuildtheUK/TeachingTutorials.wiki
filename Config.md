@@ -83,10 +83,10 @@ It is very important that this is kept up to date as it gives the plugin vital i
 **z coordinate of lobby spawn**
 
 ## Lobby_Pitch
-** Yaw of lobby spawn**
+**Yaw of lobby spawn**
 
 ## Lobby_Yaw
-** Pitch of lobby spawn**
+**Pitch of lobby spawn**
 
 ## Hologram_Max_Width
 **The maximum width a instruction hologram line should be before a new line is started**
