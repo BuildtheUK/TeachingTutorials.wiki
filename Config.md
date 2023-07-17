@@ -61,7 +61,7 @@ It is very important that this is kept up to date as it gives the plugin vital i
 **Specifies what type of TP is to occur on lesson/newlocation completion**
 
 1. 'Server' - Sends a /server command to the console and transfers the player to a different server
-2. 'LobbyLocation' - Used when you want to specify a location and world on the tutorials server
+2. 'LobbyLocation' - Used when you want to have the user teleport to the tutorials server lobby
 
 ## Server_Name
 **Used if selecting Server above**
@@ -69,7 +69,7 @@ It is very important that this is kept up to date as it gives the plugin vital i
 - Specifies the server to connect to
 
 ## Lobby_World
-**Used if selecting LobbyLocation above**
+**The lobby world for the tutorials server. The tutorials server must have a lobby, even if it is just small**
 
 - The world of the lobby
 
