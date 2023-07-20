@@ -90,3 +90,6 @@ It is very important that this is kept up to date as it gives the plugin vital i
 
 ## Hologram_Max_Width
 **The maximum width a instruction hologram line should be before a new line is started**
+
+## Min_Y
+**The y level at which a player will be teleported to the start location of the tutorial if gone below**
