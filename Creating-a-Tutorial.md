@@ -63,6 +63,8 @@ A stage is as indicated by the name. It is just a part of the tutorial. You divi
 
 # Writing the Tutorial File
 
+The tutorial file is formed from a blank txt file which you can edit in notepad.
+
 ### The first line
 
 The first line in the tutorial file must specify the tutorial name, the author and the relevance of the tutorial to each category.
@@ -127,3 +129,8 @@ The perfect distance (the distance (in metres) at which the performance score wi
 Example:
 
 `~tpll,0.25;1`
+
+## Adding the file to the system
+
+To add the tutorial to the system, simply upload the file into the plugins/TeachingTutorials/NewTutorials directory in the server files.
+**Make sure you then remove it after restarting the server otherwise it will add a copy every time you restart the server**
