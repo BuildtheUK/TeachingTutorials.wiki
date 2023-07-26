@@ -123,3 +123,7 @@ The command task must be one of 3 options:
 
 In version 1.1.0 Beta 1 the tpll task needs additional information. The desired accuracy of the tpll task must be specified.
 The perfect distance (the distance (in metres) at which the performance score will be 1 and a "Perfect !" message will be displayed) must be specified first, followed by a semi colon and then the limit distance (in metres) which is the distance greater than which the tutorial will not accept the tpll command as accurate enough.
+
+Example:
+
+`~tpll,0.25;1`
