@@ -113,7 +113,7 @@ Example:
 `{Corner1`
 
 ### A Task line
-A group line starts with a '~' which immediately proceeds (with no space) the type of task that is to be performed. The task type is case sensitive and can be one of 5 options:
+A task line starts with a '~' which immediately proceeds (with no space) the type of task that is to be performed. The task type is case sensitive and can be one of 5 options:
 `tpll`, `command`, `selection`, `place`, `chat`
 
 The rest of the line depends on the task type.
