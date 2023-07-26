@@ -89,8 +89,16 @@ There are some rules for writing the order of Stages, Steps and Groups.
 
 ### A Stage line
 
-A stage line starts with '[' which immediately proceeds (with no space) the Stage name.
+A stage line starts with a '[' which immediately proceeds (with no space) the Stage name.
 
 Example:
 
 `[BTE Basics`
+
+### A Step line
+
+A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma and the step instructions.
+
+Example:
+
+`(The /ll command, Use /ll to locate yourself on the world`
