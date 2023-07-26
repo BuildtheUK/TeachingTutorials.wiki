@@ -113,3 +113,10 @@ Example:
 ### A Task line
 A group line starts with a '~' which immediately proceeds (with no space) the type of task that is to be performed. The task type is case sensitive and can be one of 5 options:
 'tpll', 'command', 'selection', 'place', 'chat'
+
+The rest of the line depends on the task type.
+
+In version 1.0.2, only 'command' needs any additional information and all other task types are just specified as `~TaskType`.
+
+The command task must be one of 3 options:
+`~command,none`, `~command,virtualBlocks`, `~command,full `
