@@ -66,4 +66,5 @@ The first line in the tutorial file must specify the tutorial name, the author a
 The relevances to each category are integers from 0 to 100.
 
 Line 1:
+
 `Tutorial Name,UUID of Creator,Tpll relevance,WorldEdit relevance,Colouring relevance,Detialing relevance,Terraforming Relevance`
