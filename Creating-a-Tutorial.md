@@ -65,4 +65,5 @@ A stage is as indicated by the name. It is just a part of the tutorial. You divi
 The first line in the tutorial file must specify the tutorial name, the author and the relevance of the tutorial to each category.
 The relevances to each category are integers from 0 to 100.
 
+Line 1:
 `Tutorial Name,UUID of Creator,Tpll relevance,WorldEdit relevance,Colouring relevance,Detialing relevance,Terraforming Relevance`
