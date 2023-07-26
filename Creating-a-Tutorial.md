@@ -62,9 +62,35 @@ A stage is as indicated by the name. It is just a part of the tutorial. You divi
 
 
 # Writing the Tutorial File
+
+### The first line
+
 The first line in the tutorial file must specify the tutorial name, the author and the relevance of the tutorial to each category.
 The relevances to each category are integers from 0 to 100.
 
 Line 1:
 
-`Tutorial Name,UUID of Creator,Tpll relevance,WorldEdit relevance,Colouring relevance,Detialing relevance,Terraforming Relevance`
+`Tutorial Name,UUID of Creator,Tpll relevance,WorldEdit relevance,Colouring relevance,Detailing relevance,Terraforming Relevance`
+
+### Arranging the order of tasks in a tutorial
+
+Subsequent lines define the gameplay of the tutorial. They dictate how all of the tasks in the tutorial are arranged. Each stage, step, group and task is given one line.
+
+There are some rules for writing the order of Stages, Steps and Groups.
+
+1. A Stage must be specified first. Stages can be specified at any point within the file. It indicates the end of the last Stage and the start of a new Stage.
+
+2. A Step can be specified only after a Stage line or a Task line. If a new Step is specified after a Task line it indicates that all of the Tasks and Groups in the Step are now specified.
+
+3. A Group can be specified after a Step line or a Task line. As above, if a new Group is specified after a Task line it indicates that all of the Tasks in the previous Group are now specified.
+
+4. A task can only be specified after a Group line or another Task line.
+
+
+### A Stage line
+
+A stage line starts with '[' which immediately proceeds (with no space) the Stage name.
+
+Example:
+
+`[BTE Basics`
