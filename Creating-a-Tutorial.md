@@ -97,7 +97,7 @@ Example:
 
 ### A Step line
 
-A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma and the step instructions.
+A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after whic the step instructions are specified.
 
 Example:
 
