@@ -102,3 +102,10 @@ A step line starts with a '(' which immediately proceeds (with no space) the Ste
 Example:
 
 `(The /ll command, Use /ll to locate yourself on the world`
+
+### A Group line
+A group line starts with a '{' which immediately proceeds (with no space) the Group name. The group name currently has no application within the current version of TeachingTutorials.
+
+### A Task line
+A group line starts with a '~' which immediately proceeds (with no space) the type of task that is to be performed. The task type is case sensitive and can be one of 5 options:
+'tpll', 'command', 'selection', 'place', 'chat'
