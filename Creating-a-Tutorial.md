@@ -63,7 +63,7 @@ A stage is as indicated by the name. It is just a part of the tutorial. You divi
 
 # Writing the Tutorial File
 
-The tutorial file is formed from a blank txt file which you can edit in notepad.
+The tutorial file is formed from a blank txt file which you can edit in notepad. This is then uploaded to the server files.
 
 ### The first line
 
