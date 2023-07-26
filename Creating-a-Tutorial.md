@@ -97,7 +97,7 @@ Example:
 
 ### A Step line
 
-A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after whic the step instructions are specified.
+A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after which the step instructions are specified.
 
 Example:
 
@@ -112,11 +112,14 @@ Example:
 
 ### A Task line
 A group line starts with a '~' which immediately proceeds (with no space) the type of task that is to be performed. The task type is case sensitive and can be one of 5 options:
-'tpll', 'command', 'selection', 'place', 'chat'
+`tpll`, `command`, `selection`, `place`, `chat`
 
 The rest of the line depends on the task type.
 
 In version 1.0.2, only 'command' needs any additional information and all other task types are just specified as `~TaskType`.
 
 The command task must be one of 3 options:
-`~command,none`, `~command,virtualBlocks`, `~command,full `
+`~command,none`, `~command,virtualBlocks`, `~command,full`
+
+In version 1.1.0 Beta 1 the tpll task needs additional information. The desired accuracy of the tpll task must be specified.
+The perfect distance (the distance (in metres) at which the performance score will be 1 and a "Perfect !" message will be displayed) must be specified first, followed by a semi colon and then the limit distance (in metres) which is the distance greater than which the tutorial will not accept the tpll command as accurate enough.
