@@ -99,11 +99,11 @@ Example:
 
 ### A Step line
 
-A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after which the step instructions are specified.
+A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after which the step instruction type is specified. This can either be `hologram` or `chat` and determines how the instruction is displayed. After this there is a comma and then the instructions are specified.
 
 Example:
 
-`(The /ll command, Use /ll to locate yourself on the world`
+`(The /ll command,hologram,Use /ll to locate yourself on the world`
 
 ### A Group line
 A group line starts with a '{' which immediately proceeds (with no space) the Group name. The group name currently has no application within the current version of TeachingTutorials.
