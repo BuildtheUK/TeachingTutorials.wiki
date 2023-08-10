@@ -32,7 +32,7 @@ There are 3 different action types: - They are tutorial specific so are the same
 
 ### /tpll
 A tpll command has some latitude and longitude coordinates and that's it.
-A user must perform the tpll command and get within 1 metre (not 1 block, the distance is calculated via the geographical coordinates) to complete the task.
+A user must perform the tpll command and get within 1 metre (not 1 block, the distance is calculated via the geographical coordinates) to complete the task, or in version 1.1.0 the distance as specified in the task.
 
 ### Chat
 A chat command has a specific case sensitive message which must be entered.
