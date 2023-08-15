@@ -12,3 +12,7 @@ Adding an event simply involves adding an entry to the `Events` table of your da
 All that is required is the UUID of the player for which the event is to be performed and then the event that it to be performed. The timestamp is inserted automatically by the DB when the UUID and EventName are inserted as a row.
 
 The Tutorials plugin will delete the event from the table once it has been registered.
+
+If you have the Tutorials plugin on a different server then you will have to transfer the player to the tutorials server from your own plugin. The events system will then pick it up as normal.
+
+If multiple events were added before a player was transferred or if multiple events are added between event checking cycles then it will take the most recent one and discard the other. Hence the timestamp feature.
