@@ -9,6 +9,8 @@ All tutorials in the tutorials system are made up of a combination of 5 basic, f
 
 These are the building blocks of all tutorials
 
+For each tutorial, a creator can create multiple 'locations'. This is the same tutorial but with different answers, instructions and start locations. Locations are created after a tutorial is created and added by simply running through the tutorial and the system sets the answers to that of the creators input. See the page on creating locations once you have created and added a tutorial.
+
 ## The Fundamental Tasks
 
 ### Place
