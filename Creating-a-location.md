@@ -25,7 +25,7 @@ A tutorial itself doesn't have any answers associated with it, the creator sets 
 
 The area will now be generated in a new world and you will be transported shortly.
 
-At this point your job is to run though the tutorial, and the blocks you select, commands you run, messages you send etc. will determine the answers. For each task, when you enter the answer you will be able to change it up until you `/tutorials [difficulty]` which specifies the difficulty of the task you just completed.
+At this point your job is to run though the tutorial, and the blocks you select, commands you run, messages you send etc. will determine the answers. For each task, when you enter the answer you will be able to change it up until you run `/tutorials [difficulty]` which specifies the difficulty of the task you just completed.
 
 Do not worry too much about the difficulty, but it must be an integer or floating point number between 0 and 1. This is [0,1] in set notation, so 0 and 1 are allowed values.
 
