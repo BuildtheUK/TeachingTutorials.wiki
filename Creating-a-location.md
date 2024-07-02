@@ -1,4 +1,4 @@
-### Introduction
+# Introduction
 In order for a 'tutorial' to be playable, it needs to have a least one location. A location is to a tutorial as a 'map' is to a minigames game.
 
 A tutorial can have an unlimited number of locations created for it, they are created by the creator of the tutorial in the process outlined below. The purpose of locations is to allow players to practice the same tutorial multiple times without learning the answers.
@@ -8,7 +8,7 @@ The process for completing a given tutorial is the same for any location of that
 A tutorial itself doesn't have any answers associated with it, the creator sets the answers to a *location*.
 
 
-### Creating a location/setting the answers.
+# Creating a location/setting the answers.
 
 0. If you have a multi-server setup, connect to the tutorials server. (Use /server tutorials on the BTE UK server). 
 1. Open the tutorials menu using the green emerald, or tape /tutorials
