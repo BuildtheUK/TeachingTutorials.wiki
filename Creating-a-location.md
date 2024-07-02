@@ -11,7 +11,7 @@ A tutorial itself doesn't have any answers associated with it, the creator sets 
 # Creating a location/setting the answers.
 
 0. If you have a multi-server setup, connect to the tutorials server. (Use /server tutorials on the BTE UK server). 
-1. Open the tutorials menu using the green emerald, or tape /tutorials
+1. Open the tutorials menu using the green emerald, or type /tutorials
 2. Click on the admin menu open in the bottom left hand corner
 3. Click the bookshelf option for 'My Tutorials'. In the My Tutorials menu you will have the option to set tutorials in use or create new locations for them.
 
