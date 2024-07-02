@@ -21,7 +21,7 @@ A tutorial itself doesn't have any answers associated with it, the creator sets 
 4. Right click on the tutorial that you want to create a location for.
 5. Find your tutorial's new location on Google Maps
 6. Use tpll to define the region that needs to be generated. When you tpll you will tpll into the void. Your tpll points will be used as your points, you only have to tpll, you do not need to select anything. Go round in a circle, marking out the bounds of the area. This does not have to be precise because the terrain will be generated in chunks.
-7. Once you have finished drawing the area, run `tutorials endarea` and then tpll one more time to the desired start location of the location.
+7. Once you have finished drawing the area, run `/tutorials endarea` and then tpll one more time to the desired start location of the location.
 
 The area will now be generated in a new world and you will be transported shortly.
 
