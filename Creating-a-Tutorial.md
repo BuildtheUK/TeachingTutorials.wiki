@@ -29,8 +29,10 @@ A user must enter the command with the correct command args in order to complete
 There are 3 different action types: - They are tutorial specific so are the same regardless of which 'location' the player is running through. It is specified against the task when creating the tutorial rather than inputed with the answers when creating a location for the tutorial.
 
 - 'none' - No action is taken, the command event is cancelled and blocked, the user just enters the command and nothing else happens and the task is completed.
-- 'virtualBlocks' - Used for displaying virtual blocks after completing a WorldEdit command. The virtual blocks mechanism works for all WorldEdit commands which invoke a world change, for example //line, //set, //stack. A command of this type must occur after a selection task.
+- 'virtualBlocks' - Used for displaying virtual blocks after completing a WorldEdit command. The virtual blocks mechanism works for all stand alone WorldEdit commands which invoke a world change, for example //line, //set, //stack. //copy and //paste do not work yet. A command of this type must occur after a selection task.
 - 'full' - This will not cancel the command event and will perform the command fully. This is useful for a //wand command as you want the wand to actually be given to the player.
+
+//gmask will be added in the near future and uses the 'none' action type.
 
 ### /tpll
 A tpll command has some latitude and longitude coordinates and that's it.
