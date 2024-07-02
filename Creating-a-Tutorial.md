@@ -29,12 +29,12 @@ A user must enter the command with the correct command args in order to complete
 There are 3 different action types: - They are tutorial specific so are the same regardless of which 'location' the player is running through. It is specified against the task when creating the tutorial rather than inputed with the answers when creating a location for the tutorial.
 
 - 'none' - No action is taken, the command event is cancelled and blocked, the user just enters the command and nothing else happens and the task is completed.
-- 'virtualBlocks' - Used for displaying virtual blocks after completing a WorldEdit command. You must be careful when using this, currently this will only work if the command is //line. More options will be added in the future because unfortunately it essentially involves recoding WorldEdit.
+- 'virtualBlocks' - Used for displaying virtual blocks after completing a WorldEdit command. The virtual blocks mechanism works for all WorldEdit commands which invoke a world change, for example //line, //set, //stack. A command of this type must occur after a selection task.
 - 'full' - This will not cancel the command event and will perform the command fully. This is useful for a //wand command as you want the wand to actually be given to the player.
 
 ### /tpll
 A tpll command has some latitude and longitude coordinates and that's it.
-A user must perform the tpll command and get within 1 metre (not 1 block, the distance is calculated via the geographical coordinates) to complete the task, or in version 1.1.0 the distance as specified in the task.
+A user must perform the tpll command and get within a distance specified in the task. (The distance is calculated via the geographical coordinates not blocks, so the unit is metres). 
 
 ### Chat
 A chat command has a specific case sensitive message which must be entered.
