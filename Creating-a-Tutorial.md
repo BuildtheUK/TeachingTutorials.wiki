@@ -103,11 +103,11 @@ Example:
 
 ### A Step line
 
-A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after which the step instruction type is specified. This can either be `hologram` or `chat` and determines how the instruction is displayed. After this there is a comma and then the instructions are specified.
+A step line starts with a '(' which immediately proceeds (with no space) the Step name. There is then a comma after which the step instruction type is specified. This can either be `hologram` or `chat` and determines how the instruction is displayed. The instructions for a step are written when creating a location for the tutorial.
 
 Example:
 
-`(The /ll command,hologram,Use /ll to locate yourself on the world`
+`(The /ll command,hologram`
 
 ### A Group line
 A group line starts with a '{' which immediately proceeds (with no space) the Group name. The group name currently has no application within the current version of TeachingTutorials.
@@ -127,7 +127,7 @@ In version 1.0.2, only 'command' needs any additional information and all other 
 The command task must be one of 3 options:
 `~command,none`, `~command,virtualBlocks`, `~command,full`
 
-In version 1.1.0 Beta 1 the tpll task needs additional information. The desired accuracy of the tpll task must be specified.
+Above version 1.1.0 Beta 1 the tpll task needs additional information. The desired accuracy of the tpll task must be specified.
 The perfect distance (the distance (in metres) at which the performance score will be 1 and a "Perfect !" message will be displayed) must be specified first, followed by a semi colon and then the limit distance (in metres) which is the distance greater than which the tutorial will not accept the tpll command as accurate enough.
 
 Example:
